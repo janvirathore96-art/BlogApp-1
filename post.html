@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Title - Blog App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo">Blog App</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="create.html">New Post</a>
+                <a href="manage.html">Manage</a>
+                <a href="auth.html" class="btn">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="single-post">
+            <h1 class="post-title">The Art of Minimalist Web Design</h1>
+            <div class="post-meta">
+                <span>Category: <a href="#">Web Development</a></span> |
+                <span>Tags: <a href="#">#design</a>, <a href="#">#simple</a>, <a href="#">#css</a></span>
+            </div>
+            <div class="post-content">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor,
+                    dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas
+                    ligula massa, varius a, semper congue, euismod non, mi.</p>
+                <p>Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet
+                    erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque
+                    congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent
+                    egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales.
+                </p>
+                <blockquote>"Simplicity is the ultimate sophistication." - Leonardo da Vinci</blockquote>
+                <p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; In ac dui
+                    quis mi consectetuer lacinia. Nam pretium turpis et arcu. Duis arcu tortor, suscipit eget, imperdiet
+                    nec, imperdiet iaculis, ipsum.</p>
+            </div>
+        </article>
+
+        <section class="comments-section">
+            <h2 class="section-title">Comments (2)</h2>
+            <div class="comment-list">
+                <div class="comment">
+                    <p class="comment-author">Jane Doe</p>
+                    <p>This is a wonderfully insightful article. Thank you for sharing!</p>
+                </div>
+                <div class="comment">
+                    <p class="comment-author">John Smith</p>
+                    <p>Great points on keeping the design clean. It really makes a difference.</p>
+                </div>
+            </div>
+            <form class="comment-form">
+                <h3 class="form-title">Leave a Comment</h3>
+                <textarea placeholder="Write your comment here..." required></textarea>
+                <button type="submit" class="btn">Post Comment</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Blog App. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

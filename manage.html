@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Posts - Blog App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo">Blog App</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="create.html">New Post</a>
+                <a href="manage.html">Manage</a>
+                <a href="auth.html" class="btn">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="management-section">
+            <h2 class="section-title">Manage Your Posts</h2>
+            <table class="post-table">
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>Date Published</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>The Art of Minimalist Web Design</td>
+                        <td>Web Development</td>
+                        <td>2025-09-05</td>
+                        <td>
+                            <a href="#" class="btn btn-secondary">Update</a>
+                            <a href="#" class="btn btn-danger">Delete</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>A Guide to Classic Literature</td>
+                        <td>Books</td>
+                        <td>2025-09-02</td>
+                        <td>
+                            <div class="action-buttons">
+                                <a href="#" class="btn btn-secondary">Update</a>
+                                <a href="#" class="btn btn-danger">Delete</a>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Traveling on a Budget</td>
+                        <td>Lifestyle</td>
+                        <td>2025-08-28</td>
+                        <td>
+                            <a href="#" class="btn btn-secondary">Update</a>
+                            <a href="#" class="btn btn-danger">Delete</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Blog App. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
